@@ -602,6 +602,8 @@ Economics
         
 * |OK_ICON| `Property Comps — Comparable Property Sales Across 11 Global Markets - Free API providing 44M+ [...] <https://api.nwc-advisory.com/docs>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Property-Comps.yml>`_]
         
+* |OK_ICON| `Raspberry Pi Official List Prices and Production Lifecycle (2012-2026) - Every official US [...] <https://github.com/raspberry-tips/rpi-prices-lifecycle>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Raspberry-Pi-Official-Prices-and-Lifecycle.yml>`_]
+        
 * |OK_ICON| `RecentProfit Official Brand Savings Data - A dated U.S. consumer-savings dataset covering 33 [...] <https://github.com/clouddress/recentprofit-official-savings-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/RecentProfit-Official-Brand-Savings.yml>`_]
         
 * |OK_ICON| `Regional Price Index - Digital Subscription Prices by Country - Local list prices of digital [...] <https://github.com/vidneat/regional-price-index-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Regional-Price-Index.yml>`_]
@@ -2214,6 +2216,8 @@ Software
 * |OK_ICON| `MCP Registry servers - One row per server in the official Model Context Protocol (MCP) [...] <https://huggingface.co/datasets/tanod/mcp-registry-servers>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/MCP-Registry-servers.yml>`_]
         
 * |OK_ICON| `ProtocolProbe MCP registry facts - One record per server in the official Model Context [...] <https://huggingface.co/datasets/sultan57/mcp-registry-facts>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/ProtocolProbe-MCP-registry-facts.yml>`_]
+        
+* |OK_ICON| `Raspberry Pi Imager OS Download Shares (2021-2026) - Time series of which operating systems [...] <https://github.com/raspberry-tips/rpi-os-trends>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/Raspberry-Pi-Imager-OS-Download-Shares.yml>`_]
         
 * |OK_ICON| `AI Tools Mortality and Product Hunt Graveyard 2026 (RightAIChoice) - Survival study of 2,291 [...] <https://rightaichoice.com/state-of-ai-tools/graveyard>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/RightAIChoice-AI-Tools-Mortality-and-Product-Hunt-Graveyard-2026.yml>`_]
         
