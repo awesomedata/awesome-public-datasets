@@ -2068,6 +2068,8 @@ SocialSciences
         
 * |FIXME_ICON| `Banned Books — Open Censorship Core - Open dataset documenting book bans and challenges [...] <https://www.banned-books.org/dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Banned-Books-Open-Censorship-Core.yml>`_]
         
+* |OK_ICON| `Bible Data from Christian Pure - Bible places, subjects, saints and Easter dates - The 1,246 [...] <https://github.com/christianpure/bible-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Bible-Data-Christian-Pure.yml>`_]
+        
 * |OK_ICON| `BookRank Open Data - books ranked from open reader ratings - 14,000+ books (4,800+ scored) [...] <https://openbookrank.com/en/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/BookRank-Open-Data.yml>`_]
         
 * |FIXME_ICON| `Brightcast Global Hope Index - Daily 0-100 index measuring the volume and quality of verified [...] <https://www.brightcast.news/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Brightcast-Global-Hope-Index.yml>`_]
