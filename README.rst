@@ -969,6 +969,8 @@ GIS
         
 * |OK_ICON| `OpenAddresses <http://openaddresses.io/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenAddresses.yml>`_]
         
+* |OK_ICON| `OpenPlaceRules place-rules registry - A JSON registry of documented rules for camera glasses, [...] <https://github.com/openplacerules/dataset/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenPlaceRules-place-rules-registry.yml>`_]
+        
 * |OK_ICON| `OpenStreetMap (OSM) <http://wiki.openstreetmap.org/wiki/Downloading_data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenStreetMap-OSM.yml>`_]
         
 * |OK_ICON| `Pleiades - Gazetteer and graph of ancient places <https://pleiades.stoa.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Pleiades.yml>`_]
