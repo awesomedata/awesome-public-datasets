@@ -887,6 +887,8 @@ Finance
 * |OK_ICON| `Google Finance <https://www.google.com/finance>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Google-Finance.yml>`_]
         
 * |OK_ICON| `NYSE Market Data <ftp://ftp.nyxdata.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/NYSE-Market-Data.yml>`_]
+
+* |OK_ICON| `SEC EDGAR Corporate Filings MCP - Structured access to 10-K, 10-Q, 8-K filings, and XBRL financial facts via a free MCP server <https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp>`_
         
 * |OK_ICON| `OANDA <http://www.oanda.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/OANDA.yml>`_]
         
