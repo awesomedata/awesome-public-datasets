@@ -1618,8 +1618,6 @@ InterDisciplinary
 * |OK_ICON| `Longze Fastener Standards Data - Open dimensional data for 16 DIN, ISO and ASME fastener [...] <https://github.com/w1372068887-pixel/longze-fastener-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Longze-Fastener-Standards-Data.yml>`_]
         
 * |OK_ICON| `Reference Source - 288 reference datasets, about 119,000 records, where every record carries [...] <https://github.com/joelp22-maker/referencesource-data/blob/main/README.md>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Reference-Source.yml>`_]
-        
-* |OK_ICON| `A Placeholder <https://kagi.com>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/placeholder.yml>`_]
     
 MachineLearning
 ---------------
