@@ -2428,6 +2428,8 @@ Transportation
         
 * |OK_ICON| `US Vehicle Reliability - NHTSA Owner Complaints & Recalls - Derived open datasets from the US [...] <https://huggingface.co/ProblemsByVin>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/US-Vehicle-Reliability-NHTSA-ProblemsByVin.yml>`_]
         
+* |OK_ICON| `World Airport Database - ready-to-query airport data (SQLite + CSV + JSON) - Ready-to-query [...] <https://github.com/Loggableim/world-airports-db>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/World-Airport-Database.yml>`_]
+        
 * |OK_ICON| `World Train Routes (TrainRouter Atlas) - 744 of the world's notable train routes — high- [...] <https://github.com/Flightmussy/trainrouter-atlas>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/World-Train-Routes-TrainRouter-Atlas.yml>`_]
     
 eSports
