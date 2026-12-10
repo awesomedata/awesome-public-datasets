@@ -498,6 +498,8 @@ Economics
         
 * |OK_ICON| `Cloud Data Warehouse Pricing - List prices for cloud data warehouse compute and storage [...] <https://bigdataexplained.com/data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Cloud-Warehouse-Pricing.yml>`_]
         
+* |OK_ICON| `Consumer AI Hardware 24-Month Cost Dataset - Document-verified dataset of 34 consumer AI [...] <https://github.com/poirot1226/aihardwaredb-open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Consumer-AI-Hardware-24-Month-Cost-Dataset.yml>`_]
+        
 * |OK_ICON| `CoworkingView European Coworking Price Index - Open dataset of flexible-office and coworking [...] <https://coworkingview.com/en/tools/price-index#price-index-downloads>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/CoworkingView-European-Coworking-Price-Index.yml>`_]
         
 * |FIXME_ICON| `Cyprus Home Asking Prices by City, Type and Bedrooms (monthly) - Monthly asking prices of [...] <https://doi.org/10.5281/zenodo.24132080>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Cyprus-Home-Asking-Prices-Monthly.yml>`_]
