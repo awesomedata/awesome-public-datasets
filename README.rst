@@ -75,6 +75,8 @@ Agriculture
 Architecture
 ------------
         
+* |OK_ICON| `FUNES Open 3D Architecture Dataset - Open multi-view photogrammetry dataset of 20 historic [...] <https://zenodo.org/records/24435910>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/FUNES-Open-3D-Architecture-Dataset.yml>`_]
+        
 * |OK_ICON| `Swiss Apartment Models - This dataset contains detailed data on 42,207 apartments (242,257 [...] <https://zenodo.org/record/7070952#.Y0mACy0RqO0>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/appartment-models.yml>`_]
         
 * |OK_ICON| `Rebar Sizes, Weights and Areas (US and Metric) - Nominal sizes, unit weights and cross- [...] <https://github.com/rebarcount/rebar-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/rebar-sizes-weights.yml>`_]
