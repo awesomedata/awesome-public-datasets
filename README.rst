@@ -2213,6 +2213,8 @@ Software
         
 * |OK_ICON| `Awesome Reverse-Engineered - 16,844 open-source projects built by reverse engineering closed [...] <https://github.com/alexgaoth/awesome-reverse-engineered>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/Awesome-Reverse-Engineered.yml>`_]
         
+* |OK_ICON| `Everyversion - Version History, Download Links and Checksums of 442 Desktop Apps - Release [...] <https://github.com/cristiangguasch/everyversion>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/Everyversion.yml>`_]
+        
 * |OK_ICON| `FLOSSmole data about free, libre, and open source software development <http://flossdata.syr.edu/data/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/FLOSSmole-data-about-free-libre-and-open-source-software-development.yml>`_]
         
 * |FIXME_ICON| `Libraries.io Open Source Repository and Dependency Metadata <https://doi.org/10.5281/zenodo.1068916>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/Libraries.io-Open-Source-Repository-and-Dependency-Metadata.yml>`_]
