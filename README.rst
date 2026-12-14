@@ -896,6 +896,8 @@ Finance
         
 * |OK_ICON| `OpenCard DB - Community-maintained open dataset of credit card product metadata covering 189 [...] <https://github.com/thedavidweng/opencard-db>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/OpenCard-DB.yml>`_]
         
+* `Open Finance & Trade Reference Datasets (2026) <https://github.com/QiJi11/open-finance-trade-datasets>`_ - Weekly-verified IBAN registry rules, US customs MPF/HMF fees & Incoterms 2026, and 53 bank statement format schemas in JSON and UTF-8 BOM CSV with SHA-256 manifest.
+        
 * |OK_ICON| `Peru SMV Financial Statements - Normalized financial statements of 682 companies supervised [...] <https://github.com/AtlasLedger/smv-eeff>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Peru-SMV-Financial-Statements.yml>`_]
         
 * |OK_ICON| `Polisa - Insurance market data for 18 Central and Eastern European markets - Premium by line [...] <https://polisapro.com/data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Polisa-CEE-Insurance-Market-Data.yml>`_]
