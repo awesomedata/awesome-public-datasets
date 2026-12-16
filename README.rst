@@ -1059,6 +1059,8 @@ Government
 * |OK_ICON| `Chicago <https://data.cityofchicago.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Chicago.yml>`_]
         
 * |OK_ICON| `Chile <https://datos.gob.cl/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Chile.yml>`_]
+
+* `Chile Official Public Fuel Prices, Career Wages & Health Copays Benchmark (2026-12) <https://doi.org/10.5281/zenodo.25173967>`_ - 1,061 verified official Chilean public records (CNE commune fuel prices, MINEDUC MiFuturo career wages/tuition with CLP and UF separated, FONASA PAD healthcare copays) in CSV/JSON with Zenodo DOI, Hugging Face dataset, and login-free REST/MCP API (`Propilot <https://propilot.ai/devs>`_).
         
 * |OK_ICON| `China <https://data.stats.gov.cn/dg/website/page.html#/pc/national/en/home>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/China.yml>`_]
         
