@@ -2072,6 +2072,8 @@ SocialSciences
         
 * |OK_ICON| `ACLED (Armed Conflict Location & Event Data Project) <http://www.acleddata.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/ACLED.yml>`_]
         
+* |OK_ICON| `AI Exposure by Occupation in Spain (ocupacionesia.com) - Open dataset scoring 502 Spanish [...] <https://ocupacionesia.com/fuentes/#descargas>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/AI-Exposure-Occupations-Spain.yml>`_]
+        
 * |OK_ICON| `Agency AI Policies (marketing, PR and creative agencies) - One row per AI policy that a [...] <https://github.com/bigpipe-agency/agency-ai-terms/tree/main/research>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Agency-AI-Policies.yml>`_]
         
 * |OK_ICON| `Authoritarian Ruling Elites Database - The Authoritarian Ruling Elites Database (ARED) is a [...] <https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QZ9BSA>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Authoritarian-Ruling-Elites.yml>`_]
