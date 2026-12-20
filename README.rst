@@ -1008,6 +1008,8 @@ Government
         
 * |OK_ICON| `Alberta, Province of Canada <https://open.alberta.ca/opendata>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Alberta-Province-of-Canada.yml>`_]
         
+* |OK_ICON| `Alertadata Public Tenders and Building Permits Sample - Open CC0 sample of recent public procurement notices and building permits from 12 countries <https://huggingface.co/datasets/alertadata/public-tenders-samples>`_
+        
 * |FIXME_ICON| `Antwerp, Belgium <https://www.antwerpen.be/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Antwerp-Belgium.yml>`_]
         
 * |OK_ICON| `Argentina (non official) <http://datos.gob.ar>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Argentina-non-official.yml>`_]
