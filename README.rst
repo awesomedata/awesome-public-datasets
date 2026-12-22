@@ -891,6 +891,8 @@ Finance
 * |OK_ICON| `Google Finance <https://www.google.com/finance>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Google-Finance.yml>`_]
         
 * |OK_ICON| `NYSE Market Data <ftp://ftp.nyxdata.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/NYSE-Market-Data.yml>`_]
+
+* |OK_ICON| `TradingLookup Open Financial Datasets - CC BY 4.0 primary-source CSVs (UK/EU CFD loss rates 2018-2026, prop firm rules & payout proofs, crypto fees, FCA tracker, macro calendars) with Zenodo DOIs <https://tradinglookup.com/data/>`_
         
 * |OK_ICON| `OANDA <http://www.oanda.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/OANDA.yml>`_]
         
