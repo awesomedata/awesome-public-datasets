@@ -977,6 +977,8 @@ GIS
         
 * |OK_ICON| `OpenStreetMap (OSM) <http://wiki.openstreetmap.org/wiki/Downloading_data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenStreetMap-OSM.yml>`_]
         
+* |OK_ICON| `OpenVicinity - Every country, region, city, town and district of the world (5.9 million [...] <https://www.openvicinity.com/download>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenVicinity.yml>`_]
+        
 * |OK_ICON| `Pleiades - Gazetteer and graph of ancient places <https://pleiades.stoa.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Pleiades.yml>`_]
         
 * |OK_ICON| `Reverse Geocoder using OSM data <https://github.com/kno10/reversegeocode>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Reverse-Geocoder-using-OSM-data.yml>`_]
