@@ -2319,6 +2319,8 @@ TimeSeries
         
 * |OK_ICON| `3W dataset - To the best of its authors' knowledge, this is the first realistic and public [...] <https://github.com/ricardovvargas/3w_dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//TimeSeries/3W-dataset-rare-undesirable-real-events-in-oil-wells.yml>`_]
         
+* |OK_ICON| `Bitcoin Mining Difficulty and Network Data - Every Bitcoin difficulty adjustment since the [...] <https://github.com/Doefin/bitcoin-mining-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//TimeSeries/Bitcoin-Mining-Difficulty-and-Network-Data.yml>`_]
+        
 * |OK_ICON| `Databanks International Cross National Time Series Data Archive <http://www.cntsdata.com>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//TimeSeries/Databanks-International-Cross-National-Time-Series-Data-Archive.yml>`_]
         
 * |OK_ICON| `Hard Drive Failure Rates <https://www.backblaze.com/hard-drive-test-data.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//TimeSeries/Hard-Drive-Failure-Rates.yml>`_]
