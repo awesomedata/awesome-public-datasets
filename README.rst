@@ -1308,6 +1308,8 @@ Government
         
 * |OK_ICON| `South Africa <http://www.statssa.gov.za/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/South-Africa.yml>`_]
         
+* |OK_ICON| `Spain Open Data (Datos Abiertos de España) - Daily-updated normalized CSV (UTF-8 BOM) and [...] <https://github.com/PabloTheBlink/datos-abiertos-espana>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Spain-Open-Data.yml>`_]
+        
 * |FIXME_ICON| `Utah, US State <https://www.utah.gov/government/data.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/State-of-Utah-US.yml>`_]
         
 * |OK_ICON| `Swiss Household Employment Official Figures and Canton Rules 2026 - CC BY 4.0 CSV and JSON of [...] <https://clino.ch/en/sources>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Switzerland-Household-Employment-2026.yml>`_]
