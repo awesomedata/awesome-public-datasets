@@ -2241,8 +2241,6 @@ Software
         
 * |OK_ICON| `deployedbyai The Deploy Log - What actually got deployed with AI, one row per deployment with [...] <https://deployedbyai.com/log/?k=awesome>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/deployedbyai-The-Deploy-Log.yml>`_]
         
-* |FIXME_ICON| `Free Remote MCP Servers, tested weekly (open endpoints from the official MCP Registry) - [...] <https://github.com/diegobruegger-prog/free-remote-mcp-servers>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/free-remote-mcp-servers-tested-weekly.yml>`_]
-        
 * |OK_ICON| `MCP Server Resource Benchmark (RAM, Startup Time, Tool Counts) - Measured resident memory, [...] <https://huggingface.co/datasets/iBlessi/mcp-server-resource-benchmark>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/mcp-server-resource-benchmark.yml>`_]
         
 * |OK_ICON| `pricing-models — per-unit API pricing dataset - Machine-readable per-unit pricing for the [...] <https://github.com/UNAUTH-ACCESS/pricing-models>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/pricing-models-API-pricing-dataset.yml>`_]
