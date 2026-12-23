@@ -2192,6 +2192,8 @@ SocialSciences
         
 * |OK_ICON| `World Inequality Database - The World Inequality Database (WID.world) aims to provide open [...] <https://wid.world>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/World-Inequality-Database.yml>`_]
         
+* |OK_ICON| `World Monitor Country Resilience Ranking - Ranked resilience scores for 196 countries with [...] <https://www.worldmonitor.app/countries/resilience-ranking.json>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/World-Monitor-Country-Resilience-Ranking.yml>`_]
+        
 * |OK_ICON| `WorldPop project - Worldwide human population distributions <https://hub.worldpop.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldPop-project.yml>`_]
         
 * |OK_ICON| `Wounded Warriors Veteran Resources Directory - Open dataset of 100,437 verified U.S. veteran- [...] <https://warriorsfund.org>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Wounded-Warriors-Veteran-Resources.yml>`_]
@@ -2435,6 +2437,8 @@ Transportation
 * |OK_ICON| `US Vehicle Reliability - NHTSA Owner Complaints & Recalls - Derived open datasets from the US [...] <https://huggingface.co/ProblemsByVin>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/US-Vehicle-Reliability-NHTSA-ProblemsByVin.yml>`_]
         
 * |OK_ICON| `World Airport Database - ready-to-query airport data (SQLite + CSV + JSON) - Ready-to-query [...] <https://github.com/Loggableim/world-airports-db>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/World-Airport-Database.yml>`_]
+        
+* |OK_ICON| `World Monitor Maritime Chokepoint Status - Disruption score, status, AIS congestion and [...] <https://www.worldmonitor.app/chokepoints/status.json>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/World-Monitor-Maritime-Chokepoint-Status.yml>`_]
         
 * |OK_ICON| `World Train Routes (TrainRouter Atlas) - 744 of the world's notable train routes — high- [...] <https://github.com/Flightmussy/trainrouter-atlas>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Transportation/World-Train-Routes-TrainRouter-Atlas.yml>`_]
     
