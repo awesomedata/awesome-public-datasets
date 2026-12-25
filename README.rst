@@ -1144,6 +1144,8 @@ Government
         
 * |OK_ICON| `Houston, TX, US <http://data.houstontx.gov/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Houston-TX-US.yml>`_]
         
+* |OK_ICON| `India Election Results Open Data (ChunavUpdate) - Verified CC BY 4.0 JSON datasets of Indian election results compiled from official Election Commission of India (ECI) and State Election Commission (SEC) records, 1951-2026 <https://chunavupdate.com/en/open-data/>`_
+        
 * |OK_ICON| `India Land Data - Official land-record and property-registration portals for 11 Indian states [...] <https://github.com/Vyzma-AI/india-land-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/India-Land-Data.yml>`_]
         
 * |OK_ICON| `Indian Government Data <https://data.gov.in/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Indian-Government-Data.yml>`_]
