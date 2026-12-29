@@ -297,6 +297,8 @@ ComplexNetworks
         
 * |OK_ICON| `UFL sparse matrix collection <http://www.cise.ufl.edu/research/sparse/matrices/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ComplexNetworks/UFL-sparse-matrix-collection.yml>`_]
         
+* |OK_ICON| `Upper Midwest Food Supply Network - Supply chain knowledge graph of 343,318 nodes and 332,318 [...] <https://github.com/lodge-data/upper-midwest-food-supply-network>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ComplexNetworks/Upper-Midwest-Food-Supply-Network.yml>`_]
+        
 * |OK_ICON| `Community Resource for Archiving Wireless Data At Dartmouth - Contains datasets of pcap files [...] <https://ieee-dataport.org/collections/crawdad>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ComplexNetworks/crawdad.yml>`_]
         
 * |OK_ICON| `Steam Co-Review Network - 82,000-game Steam catalog with a 48,000-node co-review network [...] <https://github.com/lukeslp/steam-network-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ComplexNetworks/steam-network-data.yaml>`_]
