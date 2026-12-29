@@ -985,6 +985,8 @@ GIS
         
 * |OK_ICON| `Natural Earth - vectors and rasters of the world <https://www.naturalearthdata.com/downloads/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Natural-Earth.yml>`_]
         
+* |OK_ICON| `Open Blank World Maps (18 Printable Vector & Admin-1 Map Packs) - Open CC BY 4.0 cartographic [...] <https://github.com/world-geography/open-blank-world-maps>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Open-Blank-World-Maps.yml>`_]
+        
 * |OK_ICON| `OpenAddresses <http://openaddresses.io/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenAddresses.yml>`_]
         
 * |OK_ICON| `OpenPlaceRules place-rules registry - A JSON registry of documented rules for camera glasses, [...] <https://github.com/openplacerules/dataset/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/OpenPlaceRules-place-rules-registry.yml>`_]
