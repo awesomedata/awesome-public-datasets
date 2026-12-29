@@ -1176,6 +1176,8 @@ Government
         
 * |FIXME_ICON| `Jail deaths in America - The U.S. government does not release jail by jail mortality data, [...] <https://www.reuters.com/investigates/special-report/usa-jails-graphic/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Jail-deaths-in-America.yml>`_]
         
+* |OK_ICON| `Japan Food Composition Tables (8th edition, expanded 2023, flat CSV) - 2,538 foods x 57 [...] <https://github.com/w918968-sudo/jp-food-and-prefecture-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Japan-Food-Composition-Tables.yml>`_]
+        
 * |OK_ICON| `Japan - JFTC Cease-and-Desist Orders and Subcontract Act Recommendations - Machine-readable [...] <https://github.com/eoylab/jftc-actions>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Japan-JFTC-Orders-and-Recommendations.yml>`_]
         
 * |OK_ICON| `Japan - Keihyoho (Premiums and Representations Act) Enforcement Orders - Machine-readable [...] <https://github.com/eoylab/keihyo-cases>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Japan-Keihyoho-Enforcement-Orders.yml>`_]
