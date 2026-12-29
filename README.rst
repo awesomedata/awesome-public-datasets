@@ -2210,6 +2210,8 @@ SocialSciences
         
 * |OK_ICON| `WorldPop project - Worldwide human population distributions <https://hub.worldpop.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldPop-project.yml>`_]
         
+* |OK_ICON| `WorldRelat International Relations Dataset - Algorithmically derived bilateral relationship [...] <https://doi.org/10.5281/zenodo.24571444>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldRelat-International-Relations.yml>`_]
+        
 * |OK_ICON| `Wounded Warriors Veteran Resources Directory - Open dataset of 100,437 verified U.S. veteran- [...] <https://warriorsfund.org>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Wounded-Warriors-Veteran-Resources.yml>`_]
         
 * |OK_ICON| `Accessibility Atlas - 62 datasets on disability in the US and globally — demographics, [...] <https://github.com/lukeslp/accessibility-atlas>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/accessibility-atlas.yaml>`_]
