@@ -634,6 +634,8 @@ Economics
         
 * |FIXME_ICON| `SupPrice-Index - monthly price index for dietary supplements in German online retail - [...] <https://doi.org/10.5281/zenodo.22017250>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/SupPrice-Index-German-Supplement-Prices.yml>`_]
         
+* |OK_ICON| `Synthetic Warehouse and Inventory Analytics Datasets with Answer Keys - Fully synthetic [...] <https://github.com/maerskinua/loqmetra-datasets>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Synthetic-Warehouse-Inventory-Datasets.yml>`_]
+        
 * |OK_ICON| `Tampa Bay Housing Studies by ZCTA 2020-2024 - Three linked housing studies covering 132 Tampa [...] <https://richardcieplechowicz.com/tampa-bay-data/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Tampa-Bay-Housing-Studies-ZCTA-2020-2024.yml>`_]
         
 * |OK_ICON| `Tariffs Tool - Free JSON API for current US import tariff and customs-duty rates by country [...] <https://www.tariffstool.com/developers>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Tariffs-Tool.yml>`_]
