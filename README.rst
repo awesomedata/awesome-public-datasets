@@ -2128,6 +2128,8 @@ SocialSciences
         
 * |OK_ICON| `General Social Survey (GSS) since 1972 - ​​​For five decades, the General Social Survey (GSS) [...] <https://gss.norc.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/General-Social-Survey-GSS-since-1972.yml>`_]
         
+* |OK_ICON| `Geo Factbook World Country Indicators - 176 country-level indicators (population, economy, [...] <https://doi.org/10.5281/zenodo.24830136>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Geo-Factbook-World-Country-Indicators.yml>`_]
+        
 * |FIXME_ICON| `German Social Survey <https://www.gesis.org/en/home>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/German-Social-Survey.yml>`_]
         
 * |OK_ICON| `Gun Violence Data - A comprehensive, accessible database that contains records of over 260k [...] <https://github.com/jamesqo/gun-violence-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Gun-Violence-Data.yml>`_]
