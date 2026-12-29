@@ -1724,6 +1724,8 @@ MachineLearning
         
 * |OK_ICON| `Ollama vs llama.cpp vs LM Studio on One RTX 5080 - Controlled inference-runtime comparison on [...] <https://huggingface.co/datasets/iBlessi/local-llm-runtime-comparison-rtx-5080>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//MachineLearning/local-llm-runtime-comparison-rtx-5080.yml>`_]
         
+* |OK_ICON| `pakdata - Pakistan Open Datasets for Machine Learning - Eight openly licensed Pakistan- [...] <https://github.com/junaidaslam2006/pakData>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//MachineLearning/pakdata-Pakistan-Open-Datasets.yml>`_]
+        
 * |OK_ICON| `RTX 5080 LLM Power Efficiency (Watts and Joules per Token) - Measured board power, tokens per [...] <https://huggingface.co/datasets/iBlessi/rtx-5080-llm-power-efficiency>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//MachineLearning/rtx-5080-llm-power-efficiency.yml>`_]
     
 Museums
