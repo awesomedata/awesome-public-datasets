@@ -726,6 +726,8 @@ Economics
         
 * |OK_ICON| `RestoreRadar U.S. Emergency Restoration Provider Market Data (10-Metro Aggregates) - Metro- [...] <https://restoreradar.com/restoration-market-data/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/restoreradar-restoration-market-data.yml>`_]
         
+* |OK_ICON| `Synthetic Korean firm-level records, manufacturing and professional services 2024 (synthetic- [...] <https://github.com/syntab-kr/synthetic-firms-kr>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/synthetic-firms-kr.yml>`_]
+        
 * |OK_ICON| `usefulHQ Used Price Index - A daily index of secondhand consumer prices in the United States, [...] <https://github.com/ryzendigo/usefulhq-used-price-index>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/usefulHQ-Used-Price-Index.yml>`_]
         
 * |OK_ICON| `xaudaily Gold and Macro Market Readings - Daily readings for gold and macro markets with the [...] <https://github.com/Wangxian111/xaudaily-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/xaudaily-Gold-and-Macro-Readings.yml>`_]
