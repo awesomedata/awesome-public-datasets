@@ -369,6 +369,8 @@ CyberSecurity
         
 * |OK_ICON| `Agent Index - AI Compliance & Security Agents and Verified Audit Firms - Open CC BY 4.0 JSON [...] <https://huggingface.co/datasets/theagentindex/agent-index-grc-ai-agents-and-auditors>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//CyberSecurity/Agent-Index-GRC-AI-Agents-and-Auditors.yml>`_]
         
+* |OK_ICON| `Bear Builds Honeynet - One year (22 Nov 2025 to 28 Nov 2026) of scrubbed request-level events [...] <https://github.com/beartester34/bearbuilds-honeynet>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//CyberSecurity/Bear-Builds-Honeynet.yml>`_]
+        
 * |OK_ICON| `CCCS-CIC-AndMal-2020 - The dataset includes 200K benign and 200K malware samples totalling to [...] <https://www.unb.ca/cic/datasets/andmal2020.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//CyberSecurity/CCCS-CIC-AndMal-2020.yml>`_]
         
 * |OK_ICON| `Egidio Threat Lab Dataset (2026) - Documented data-breach and scam cases from the Egidio [...] <https://github.com/Gilstras67/egidio-threat-lab-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//CyberSecurity/Egidio-Threat-Lab.yml>`_]
