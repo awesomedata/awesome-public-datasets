@@ -1643,6 +1643,8 @@ ImageProcessing
 InterDisciplinary
 -----------------
         
+* |OK_ICON| `Buffio record of scientific discoveries made by AI systems - The 4 December 2026 release [...] <https://doi.org/10.5281/zenodo.24802897>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Buffio-AI-made-discoveries.yml>`_]
+        
 * |OK_ICON| `Error Correction Zoo - Semi-structured YAML data behind the Error Correction Zoo, covering [...] <https://github.com/errorcorrectionzoo/eczoo_data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Error-Correction-Zoo.yml>`_]
         
 * |OK_ICON| `Extremal Values Registry - Best-known values for 322 extremal mathematics problem variants, [...] <https://github.com/extremal-values-registry/extremal-values-registry>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Extremal-Values-Registry.yml>`_]
