@@ -2287,6 +2287,8 @@ Software
         
 * |OK_ICON| `Raspberry Pi Imager OS Download Shares (2021-2026) - Time series of which operating systems [...] <https://github.com/raspberry-tips/rpi-os-trends>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/Raspberry-Pi-Imager-OS-Download-Shares.yml>`_]
         
+* |OK_ICON| `RealTest Fixed-Fixture Online Tool & AI Utility Benchmarks - An open CC-BY-4.0 dataset of 666 [...] <https://github.com/realtest-org/online-tool-benchmarks>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/RealTest-Online-Tool-Benchmarks.yml>`_]
+        
 * |OK_ICON| `AI Tools Mortality and Product Hunt Graveyard 2026 (RightAIChoice) - Survival study of 2,291 [...] <https://rightaichoice.com/state-of-ai-tools/graveyard>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/RightAIChoice-AI-Tools-Mortality-and-Product-Hunt-Graveyard-2026.yml>`_]
         
 * |OK_ICON| `VS Code Marketplace Extension Installs - 64,490 extensions, 50,468 publishers, real install [...] <https://github.com/sujeito-operator/vscode-marketplace-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Software/VS-Code-Marketplace-Extension-Installs.yml>`_]
