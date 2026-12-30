@@ -937,6 +937,8 @@ GIS
         
 * |OK_ICON| `ArcGIS Open Data portal <http://opendata.arcgis.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/ArcGIS-Open-Data-portal.yml>`_]
         
+* |OK_ICON| `Atlas Anatolia Archaeological Sites - Machine-readable dataset of 312 excavated ancient and [...] <https://atlasanatolia.com/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Atlas-Anatolia-Archaeological-Sites.yml>`_]
+        
 * |OK_ICON| `Audiala Places - 33,289 travel points of interest across 93 countries and about 1,360 cities, [...] <https://huggingface.co/datasets/audiala/audiala-places>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/Audiala-Places.yml>`_]
         
 * |OK_ICON| `CASAS.ES open data - Buildings, dwellings and year of construction of the municipalities of Malaga [...] <https://github.com/casas-es/datos>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//GIS/CASAS-ES-Malaga-Buildings.yml>`_]
