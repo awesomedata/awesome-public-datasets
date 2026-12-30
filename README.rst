@@ -602,6 +602,8 @@ Economics
         
 * |OK_ICON| `Pergola Price Index - Quarterly index of US pergola kit list prices. Edition 1 (Q4 2026) [...] <https://thepergolakit.com/pergola-price-index/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Pergola-Price-Index.yml>`_]
         
+* |OK_ICON| `Poland Rental Market Medians - Dated asking-rent aggregates for Poland by city, district and [...] <https://github.com/thomasthinks/poland-rent-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Poland-Rental-Market-Medians.yml>`_]
+        
 * |FIXME_ICON| `Polymarket vs Kalshi price gaps (daily open dataset) - Daily CSV snapshots comparing all-in [...] <https://github.com/softdevfz/polymarket-kalshi-price-gaps>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Polymarket-Kalshi-Price-Gaps.yml>`_]
         
 * |OK_ICON| `Price Levels by Country - Price level and purchasing power for 173 countries, computed by [...] <https://wandergrade.com/data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/Price-Levels-by-Country.yml>`_]
