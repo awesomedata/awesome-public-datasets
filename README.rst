@@ -81,6 +81,8 @@ Architecture
         
 * |FIXME_ICON| `Swiss Apartment Models - This dataset contains detailed data on 42,207 apartments (242,257 [...] <https://zenodo.org/record/7070952#.Y0mACy0RqO0>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/appartment-models.yml>`_]
         
+* |OK_ICON| `Craft Quantities Construction Quantity Data and Benchmark - Machine-readable construction [...] <https://github.com/Axelima/craftquantities-open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/craftquantities-open-data.yml>`_]
+        
 * |OK_ICON| `Rebar Sizes, Weights and Areas (US and Metric) - Nominal sizes, unit weights and cross- [...] <https://github.com/rebarcount/rebar-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Architecture/rebar-sizes-weights.yml>`_]
     
 Biology
