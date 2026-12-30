@@ -680,6 +680,8 @@ Economics
         
 * |OK_ICON| `US H-1B / LCA Open Data (Cleaned) - Cleaned aggregate tables derived from US Department of [...] <https://h1b.report/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/US-H-1B-LCA-Open-Data.yml>`_]
         
+* |OK_ICON| `US Paycheck Withholding Rules 2026 (federal, FICA and 44 states + DC) - Machine-readable 2026 [...] <https://github.com/96ssg/us-paycheck-withholding-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/US-Paycheck-Withholding-Rules-2026.yml>`_]
+        
 * |OK_ICON| `US Tariff Data (HTS, additional duties by country, EU import duties by origin) - Flat CSV and [...] <https://github.com/checkdutyrates/us-tariff-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/US-Tariff-Data.yml>`_]
         
 * |OK_ICON| `US Utility Connection Fees - A compiled dataset of 1794 utility connection fee records across [...] <https://github.com/veinpsycoo/us-utility-connection-fees>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Economics/US-Utility-Connection-Fees.yml>`_]
