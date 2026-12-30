@@ -775,6 +775,8 @@ Education
         
 * |FIXME_ICON| `Program for International Student Assessement (PISA) - Contains 15-year-old students' [...] <https://www.oecd.org/pisa/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Education/PISA.yml>`_]
         
+* |OK_ICON| `Real-World Metric Scale Dataset (269 Objects & 84 Equal-Area Countries) - Curated CC0 [...] <https://github.com/soler-yang/real-world-scale-247>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Education/Real-World-Scale-247.yml>`_]
+        
 * |OK_ICON| `Student Data from Free Code Camp <https://github.com/freeCodeCamp/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Education/Student-Data-from-Free-Code-Camp.yml>`_]
         
 * |OK_ICON| `TOEIC raw-to-scaled score approximation curve - A transparent raw-correct to scaled-score [...] <https://github.com/alice51849/lumi-open-data/tree/master/toeic-score-conversion>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Education/TOEIC-Raw-to-Scaled-Approximation.yml>`_]
