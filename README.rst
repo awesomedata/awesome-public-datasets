@@ -898,6 +898,8 @@ Entertainment
 Finance
 -------
         
+* |OK_ICON| `Agents Unite US equity news and sentiment ledger - Daily per-stock reports for US equities [...] <https://github.com/rahiakil/agents-unite>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Agents-Unite-US-Equity-News-Sentiment.yml>`_]
+        
 * |OK_ICON| `Central Bank Exchange Rates (121 central banks and tax authorities) - Official exchange rates [...] <https://github.com/AllRates-Today/central-bank-exchange-rates>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/AllRatesToday-Central-Bank-Exchange-Rates.yml>`_]
         
 * |OK_ICON| `BIS Statistics - BIS statistics, compiled in cooperation with central banks and other [...] <https://data.bis.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/BIS Statistics.yml>`_]
