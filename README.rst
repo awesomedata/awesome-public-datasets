@@ -908,6 +908,8 @@ Finance
         
 * |OK_ICON| `NYSE Market Data <ftp://ftp.nyxdata.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/NYSE-Market-Data.yml>`_]
         
+* |OK_ICON| `LocalExchangeRates Airport Currency Exchange Markups & Global Cash FX Dataset - Monthly open CSV/JSON dataset comparing airport kiosk markups vs. licensed downtown cash dealers across 30 major airports and 322 cities (CC BY 4.0, no-auth JSON API) <https://localexchangerates.com/studies/worst-airport-currency-exchange-markups/>`_
+        
 * |OK_ICON| `OANDA <http://www.oanda.com/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/OANDA.yml>`_]
         
 * |OK_ICON| `OpenCard DB - Community-maintained open dataset of credit card product metadata covering 189 [...] <https://github.com/thedavidweng/opencard-db>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/OpenCard-DB.yml>`_]
