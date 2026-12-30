@@ -938,6 +938,8 @@ Finance
         
 * |OK_ICON| `Slippage Index Cross-Border Payout Fee & FX Spread Dataset - Daily machine-readable dataset [...] <https://slippageindex.com/api/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/Slippage-Index-Cross-Border-Payout-Fees.yml>`_]
         
+* |OK_ICON| `South African Financial, Tax and Market Reference Data - 74 datasets and 242 tables on South [...] <https://github.com/tradeanswers/south-africa-financial-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/South-African-Financial-Reference-Data.yml>`_]
+        
 * |FIXME_ICON| `St Louis Federal <https://fred.stlouisfed.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/St-Louis-Federal.yml>`_]
         
 * |OK_ICON| `UK Payment Practices 2017-2026 - Aggregate figures from 114,758 statutory payment practices [...] <https://github.com/Chadhauser/uk-payment-practices>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Finance/UK-Payment-Practices.yml>`_]
