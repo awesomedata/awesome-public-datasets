@@ -1092,6 +1092,8 @@ Government
         
 * |FIXME_ICON| `Canada 2026 Tax and Payroll Rates - Free MIT-licensed JSON and CSV of official 2026 Canadian [...] <https://abstractigakis.com/data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Canada-2026-Tax-Payroll-Rates.yml>`_]
         
+* |OK_ICON| `Canada Crime Data - Crime Severity Index and homicides by city, province and metro area - [...] <https://github.com/crimecanada/canada-crime-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Canada-Crime-Data.yml>`_]
+        
 * |OK_ICON| `Canada <http://open.canada.ca/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Canada.yml>`_]
         
 * |OK_ICON| `CharitySense Nonprofit Data API and Research Dataset - Free, no-auth API and public research [...] <https://data.charitysense.com/agents>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/CharitySense-Nonprofit-Data-API.yml>`_]
