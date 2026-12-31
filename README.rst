@@ -1860,6 +1860,8 @@ NaturalLanguage
         
 * |OK_ICON| `Universal Dependencies <http://universaldependencies.org>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Universal-Dependencies.yml>`_]
         
+* |OK_ICON| `Waite's The Pictorial Key to the Tarot (1910), structured - Arthur Edward Waite's 1910 book [...] <https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Waite-Pictorial-Key-to-the-Tarot-1910.yml>`_]
+        
 * |OK_ICON| `Webhose - News/Blogs in multiple languages <https://webhose.io/datasets>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Webhose.yml>`_]
         
 * |OK_ICON| `Wikidata - Wikipedia databases <https://www.wikidata.org/wiki/Wikidata:Database_download>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Wikidata.yml>`_]
