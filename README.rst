@@ -222,7 +222,7 @@ Climate+Weather
         
 * |FIXME_ICON| `Caravan - a dataset for large-sample hydrology - Caravan is an open community dataset of [...] <https://zenodo.org/record/7540792#.Y-QQGK3MKUn>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Climate+Weather/Caravan.yml>`_]
         
-* |OK_ICON| `Climate Comfort Ranking of Big Cities, 2015-2024 - Share of daylight hours with comfortable [...] <https://doi.org/10.5281/zenodo.24889941>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Climate+Weather/Climate-Comfort-Ranking-of-Big-Cities.yml>`_]
+* |FIXME_ICON| `Climate Comfort Ranking of Big Cities, 2015-2024 - Share of daylight hours with comfortable [...] <https://doi.org/10.5281/zenodo.24889941>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Climate+Weather/Climate-Comfort-Ranking-of-Big-Cities.yml>`_]
         
 * |OK_ICON| `Climate Data from UEA (updated monthly) <https://www.uea.ac.uk/groups-and-centres/climatic-research-unit/data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Climate+Weather/Climate-Data-from-UEA-updated-monthly.yml>`_]
         
@@ -1292,7 +1292,7 @@ Government
         
 * |OK_ICON| `OpenDataPhilly - OpenDataPhilly is a catalog of open data in the Philadelphia region. In [...] <https://www.opendataphilly.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Philadelphia-Open-Data.yml>`_]
         
-* |OK_ICON| `Poland Public Tenders Dataset (BZP + TED) - Open dataset of Polish public procurement notices [...] <https://github.com/atlasprzetargow/polish-tenders-dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Poland-Public-Tenders-BZP-TED.yml>`_]
+* |FIXME_ICON| `Poland Public Tenders Dataset (BZP + TED) - Open dataset of Polish public procurement notices [...] <https://github.com/atlasprzetargow/polish-tenders-dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Poland-Public-Tenders-BZP-TED.yml>`_]
         
 * |FIXME_ICON| `Polish Municipal Finances (z-dykty.pl) - Revenue, expenditure, debt and population of all [...] <https://zenodo.org/records/23218416>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Polish-Municipal-Finances.yml>`_]
         
@@ -1312,7 +1312,7 @@ Government
         
 * |OK_ICON| `Quebec City, QC, Canada <https://www.donneesquebec.ca/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Quebec-City-QC-Canada.yml>`_]
         
-* |OK_ICON| `Quebec Province of Canada <https://www.donneesquebec.ca/recherche/dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Quebec-Province-of-Canada.yml>`_]
+* |FIXME_ICON| `Quebec Province of Canada <https://www.donneesquebec.ca/recherche/dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Quebec-Province-of-Canada.yml>`_]
         
 * |OK_ICON| `Regina SK, Canada <https://openregina.ca/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Government/Regina-SK-Canada.yml>`_]
         
@@ -1543,7 +1543,7 @@ Healthcare
         
 * |OK_ICON| `Romanian Hazardous Medical Waste Procurement Dataset (CPV 9052*) - Open dataset of all [...] <https://licitatiimedicale.com/dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/Romania-Medical-Waste-Procurement-Dataset.yml>`_]
         
-* |OK_ICON| `Seed Oil Tracker Restaurant Chain Database - Seed-oil/PUFA (polyunsaturated fat) grades for [...] <https://seedoiltracker.com/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/Seed-Oil-Tracker-Restaurant-Chain-Database.yml>`_]
+* |FIXME_ICON| `Seed Oil Tracker Restaurant Chain Database - Seed-oil/PUFA (polyunsaturated fat) grades for [...] <https://seedoiltracker.com/open-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/Seed-Oil-Tracker-Restaurant-Chain-Database.yml>`_]
         
 * |OK_ICON| `Spanish Flu Dataset - Historical dataset about the 1918–1920 Spanish Flu pandemic, including [...] <https://www.kaggle.com/datasets/thepodclub/spanish-flu-dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/Spanish-Flu.yml>`_]
         
@@ -1634,7 +1634,7 @@ ImageProcessing
         
 * |OK_ICON| `Multi-View Region of Interest Prediction Dataset for Autonomous Driving - Contains 16 driving [...] <https://mediatum.ub.tum.de/1548761>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ImageProcessing/MV-ROI.yml>`_]
         
-* |FIXME_ICON| `Massive Visual Memory Stimuli, MIT <http://olivalab.mit.edu/MM/stimuli.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ImageProcessing/Massive-Visual-Memory-Stimuli-MIT.yml>`_]
+* |OK_ICON| `Massive Visual Memory Stimuli, MIT <http://olivalab.mit.edu/MM/stimuli.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ImageProcessing/Massive-Visual-Memory-Stimuli-MIT.yml>`_]
         
 * |OK_ICON| `Newspaper Navigator - This dataset consists of extracted visual content for 16,358,041 [...] <https://news-navigator.labs.loc.gov/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//ImageProcessing/Newspaper-Navigator.yml>`_]
         
@@ -1673,7 +1673,7 @@ InterDisciplinary
         
 * |OK_ICON| `Longze Fastener Standards Data - Open dimensional data for 16 DIN, ISO and ASME fastener [...] <https://github.com/w1372068887-pixel/longze-fastener-data>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Longze-Fastener-Standards-Data.yml>`_]
         
-* |FIXME_ICON| `Reference Source - 288 reference datasets, about 119,000 records, where every record carries [...] <https://github.com/joelp22-maker/referencesource-data/blob/main/README.md>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Reference-Source.yml>`_]
+* |OK_ICON| `Reference Source - 288 reference datasets, about 119,000 records, where every record carries [...] <https://github.com/joelp22-maker/referencesource-data/blob/main/README.md>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//InterDisciplinary/Reference-Source.yml>`_]
     
 MachineLearning
 ---------------
@@ -1820,7 +1820,7 @@ NaturalLanguage
         
 * |OK_ICON| `LJ Speech - Speech dataset consisting of 13,100 short audio clips of a single speaker reading [...] <https://keithito.com/LJ-Speech-Dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/LJ-Speech.yml>`_]
         
-* |OK_ICON| `Linguabase - A dataset of how English words and phrases relate, released under CC0. Thirteen [...] <https://doi.org/10.5281/zenodo.20788427>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Linguabase.yml>`_]
+* |FIXME_ICON| `Linguabase - A dataset of how English words and phrases relate, released under CC0. Thirteen [...] <https://doi.org/10.5281/zenodo.20788427>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Linguabase.yml>`_]
         
 * |OK_ICON| `Microsoft MAchine Reading COmprehension Dataset (or MS MARCO) <http://www.msmarco.org/dataset.aspx>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/MS-MARCO.yml>`_]
         
@@ -1844,7 +1844,7 @@ NaturalLanguage
         
 * |FIXME_ICON| `Personae Corpus - The Personae corpus was collected for experiments in Authorship Attribution [...] <https://zenodo.org/records/4643756#.Yl6GBehBzZQ>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Personae-Corpus.yml>`_]
         
-* |OK_ICON| `Plain Text Wikipedia (Simple English) - Clean plain-text articles from Simple English [...] <https://doi.org/10.5281/zenodo.24148436>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Plain-Text-Wikipedia.yml>`_]
+* |FIXME_ICON| `Plain Text Wikipedia (Simple English) - Clean plain-text articles from Simple English [...] <https://doi.org/10.5281/zenodo.24148436>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Plain-Text-Wikipedia.yml>`_]
         
 * |OK_ICON| `Russian Given Names — 1,551 names with meanings and ZAGS popularity - 1,551 Russian given [...] <https://github.com/mdanina/nen-imena-dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Russian-Given-Names-NEN.yml>`_]
         
@@ -2174,7 +2174,7 @@ SocialSciences
         
 * |OK_ICON| `General Social Survey (GSS) since 1972 - ​​​For five decades, the General Social Survey (GSS) [...] <https://gss.norc.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/General-Social-Survey-GSS-since-1972.yml>`_]
         
-* |OK_ICON| `Geo Factbook World Country Indicators - 176 country-level indicators (population, economy, [...] <https://doi.org/10.5281/zenodo.24830136>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Geo-Factbook-World-Country-Indicators.yml>`_]
+* |FIXME_ICON| `Geo Factbook World Country Indicators - 176 country-level indicators (population, economy, [...] <https://doi.org/10.5281/zenodo.24830136>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Geo-Factbook-World-Country-Indicators.yml>`_]
         
 * |FIXME_ICON| `German Social Survey <https://www.gesis.org/en/home>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/German-Social-Survey.yml>`_]
         
@@ -2226,7 +2226,7 @@ SocialSciences
         
 * |OK_ICON| `PewResearch Society Data Collection <http://www.pewresearch.org/data/download-datasets/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/PewResearch-Society-Data-Collection.yml>`_]
         
-* |OK_ICON| `Research Organization Registry (ROR) - Global registry of research organizations with [...] <https://doi.org/10.5281/zenodo.6347574>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Research-Organization-Registry.yml>`_]
+* |FIXME_ICON| `Research Organization Registry (ROR) - Global registry of research organizations with [...] <https://doi.org/10.5281/zenodo.6347574>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Research-Organization-Registry.yml>`_]
         
 * |OK_ICON| `Russian and Belarusian Women in International Matchmaking (2026) - Aggregated, anonymised [...] <https://github.com/lovevalentin-droid/russian-women-matchmaking-dataset>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Russian-Belarusian-Matchmaking.yml>`_]
         
@@ -2260,7 +2260,7 @@ SocialSciences
         
 * |OK_ICON| `WorldPop project - Worldwide human population distributions <https://hub.worldpop.org/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldPop-project.yml>`_]
         
-* |OK_ICON| `WorldRelat International Relations Dataset - Algorithmically derived bilateral relationship [...] <https://doi.org/10.5281/zenodo.24571444>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldRelat-International-Relations.yml>`_]
+* |FIXME_ICON| `WorldRelat International Relations Dataset - Algorithmically derived bilateral relationship [...] <https://doi.org/10.5281/zenodo.24571444>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/WorldRelat-International-Relations.yml>`_]
         
 * |OK_ICON| `Wounded Warriors Veteran Resources Directory - Open dataset of 100,437 verified U.S. veteran- [...] <https://warriorsfund.org>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//SocialSciences/Wounded-Warriors-Veteran-Resources.yml>`_]
         
