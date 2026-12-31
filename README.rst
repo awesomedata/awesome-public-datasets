@@ -1834,6 +1834,8 @@ NaturalLanguage
         
 * |OK_ICON| `Making Sense of Microposts 2016 - Named Entity rEcognition and Linking <http://microposts2016.seas.upenn.edu/challenge.html>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Making-Sense-of-Microposts-2016.yml>`_]
         
+* |OK_ICON| `Miller's Ten Thousand Dreams Interpreted (1901), structured - Gustavus Hindman Miller's 1901 [...] <https://huggingface.co/datasets/npobognik/miller-dream-dictionary>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Miller-Dream-Dictionary-1901.yml>`_]
+        
 * |OK_ICON| `Multi-Domain Sentiment Dataset (version 2.0) <http://www.cs.jhu.edu/~mdredze/datasets/sentiment/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/Multi-Domain-Sentiment-Dataset-version-2.0.yml>`_]
         
 * |OK_ICON| `No Language Left Behind (NLLB - 200vo) - Dataset based on Meta's metadata for mined bitext. [...] <https://huggingface.co/datasets/allenai/nllb>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//NaturalLanguage/NoLanguageLeftBehindNLLB200vo.yml>`_]
